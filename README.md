@@ -1,6 +1,6 @@
 # Safety Tacit Knowledge Transformer_For Manufacture Workers
-**2026 소셜임팩트리그** \n
-개인 프로젝트 부문 행정안전부 최우수 장관상 수상(2026.11.28)
+**2026 소셜임팩트리그** 
+개인 프로젝트 부문 행정안전부 **최우수 장관상** 수상(2026.11.28)
 -> Random Forest & 잔차 분석을 통한 안전 암묵지 추출 솔루션
 
 
